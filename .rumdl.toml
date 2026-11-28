@@ -1,0 +1,19 @@
+# rumdl configuration file
+
+# Global configuration options
+[global]
+# List of file/directory patterns to exclude from linting
+exclude = ["**/AGENTS.md", "**/.agents/**"]
+
+# Respect .gitignore files when scanning directories (default: true)
+respect-gitignore = true
+
+# Rule-specific configurations
+[MD013]
+line-length = 80
+code-blocks = false
+tables = false
+headings = true
+
+[MD014]
+show-output = false

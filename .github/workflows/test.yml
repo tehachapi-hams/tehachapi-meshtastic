@@ -12,11 +12,31 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Lint Markdown
+        uses: rvben/rumdl@cf01e14c3191e771caaaf2e3d79e2f3cc556453d # v0.3.8
+        with:
+          version: '0.3.8'
+          path: README.md src
+          config: .rumdl.toml
+          report-type: annotations
+          fail-on-error: false
       - name: Install stable Rust
         run: rustup toolchain install stable --profile minimal
       - name: Install mdBook
-        run: bash .github/scripts/install-mdbook.sh
+        uses: ./.github/actions/setup-mdbook
       - name: Test book
         run: rustup run stable mdbook test
       - name: Build book
         run: mdbook build
+      - name: Check local links and anchors
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          output: ${{ runner.temp }}/lychee-results.md
+          args: >-
+            --config lychee.toml
+            --cache=false
+            --offline
+            --include-fragments=anchor-only
+            --root-dir '${{ github.workspace }}/book'
+            'book/**/*.html'
