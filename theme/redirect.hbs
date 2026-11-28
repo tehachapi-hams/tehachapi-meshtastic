@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tehachapi Mesh guide</title>
+  <link rel="canonical" href="{{url}}">
+  <meta http-equiv="refresh" content="0; url={{url}}">
+</head>
+<body>
+  <p>The book has moved. <a href="{{url}}">Continue to the Tehachapi Mesh guide</a>.</p>
+  <script>
+    const source = window.location;
+    if (source.search || source.hash) {
+      const fragments = {{{fragment_map}}};
+      const mapped = fragments[source.hash];
+      const canonical = document.querySelector('link[rel="canonical"]').href;
+      const destination = new URL(mapped || canonical, source.href);
+      if (source.hash && !mapped) {
+        destination.hash = source.hash;
+      }
+      if (!destination.search) {
+        destination.search = source.search;
+      }
+      source.replace(destination.href);
+    }
+  </script>
+</body>
+</html>

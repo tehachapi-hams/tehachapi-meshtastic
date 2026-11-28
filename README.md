@@ -2,10 +2,8 @@
 
 ## About
 
-- In general, I'm coordinating this mesh on the
-  [tehachapi-hams](https://groups.io/g/tehachapi-hams) mailing list.
-  - If this becomes a large enough topic, we can split off our own group.
-- [CLICK HERE TO READ THE BOOKLET](https://tehachapi-hams.github.io/tehachapi-meshtastic/)
+Read the current [Tehachapi Mesh guide](https://tehachapi-hams.github.io/mesh/).
+This repository keeps the original Meshtastic booklet's links working.
 
 ## Edit and preview locally
 
@@ -20,7 +18,9 @@ Use the same tool versions as CI for reproducible checks.
 Install stable Rust for the `rustdoc` test runner.
 [Install Rust](https://rust-lang.org/tools/install/)
 
-From the repository root, start a live preview in your browser.
+From the repository root, start a live preview in your browser. The preview
+redirects to the published guide. Edit [book.toml](book.toml) to update the
+redirect destinations.
 
 ```sh
 mdbook serve --open
@@ -43,7 +43,7 @@ lychee --config lychee.toml --cache=false --offline \
    extension for inline lint diagnostics.
    [rumdl extension](https://zed.dev/extensions/rumdl)
 3. Open a chapter and run `markdown: open preview to the side` from the
-   command palette. For the full booklet preview, run `mdbook serve --open`
+   command palette. For a browser preview, run `mdbook serve --open`
    in Zed's terminal. Run the checks above there before submitting edits.
 
 ## License

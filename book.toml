@@ -1,4 +1,64 @@
 [book]
+title = "Tehachapi Meshtastic"
 authors = []
 language = "en"
 src = "src"
+
+[output.html]
+site-url = "https://tehachapi-hams.github.io/tehachapi-meshtastic/"
+
+[output.html.print]
+enable = false
+
+[output.html.search]
+enable = false
+
+[output.html.redirect]
+"/index.html" = "https://tehachapi-hams.github.io/mesh/"
+"/intro.html" = "https://tehachapi-hams.github.io/mesh/intro.html"
+"/chapter_1.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/configuration.html"
+"/chapter_1_mode.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/lora.html"
+"/chapter_1_channels.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/channels.html"
+"/chapter_2.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/topology.html"
+"/chapter_2_wkn.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html"
+"/chapter_2_portals.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/portals.html"
+"/chapter_3.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/run-a-node.html"
+"/chapter_3_hardware.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/hardware.html"
+"/chapter_3_location.html" = "https://tehachapi-hams.github.io/mesh/meshtastic/location.html"
+"/print.html" = "https://tehachapi-hams.github.io/mesh/print.html"
+
+# The copyright notice used to be part of the introduction.
+"/index.html#various-legal-incantations" = "https://tehachapi-hams.github.io/mesh/copyrights.html#copyrights"
+"/intro.html#various-legal-incantations" = "https://tehachapi-hams.github.io/mesh/copyrights.html#copyrights"
+
+# Route print bookmarks to their chapters. The old print view numbered
+# duplicate heading IDs across the whole book.
+"/print.html#introduction" = "https://tehachapi-hams.github.io/mesh/intro.html#introduction"
+"/print.html#various-legal-incantations" = "https://tehachapi-hams.github.io/mesh/copyrights.html#copyrights"
+"/print.html#configuration" = "https://tehachapi-hams.github.io/mesh/meshtastic/configuration.html#configuration"
+"/print.html#lora-configuration" = "https://tehachapi-hams.github.io/mesh/meshtastic/lora.html#lora-configuration"
+"/print.html#configuration-reference" = "https://tehachapi-hams.github.io/mesh/meshtastic/lora.html#configuration-reference"
+"/print.html#tehachapi-meshtastic-lora-mode" = "https://tehachapi-hams.github.io/mesh/meshtastic/lora.html#tehachapi-meshtastic-lora-mode"
+"/print.html#channels" = "https://tehachapi-hams.github.io/mesh/meshtastic/channels.html#channels"
+"/print.html#qr-code" = "https://tehachapi-hams.github.io/mesh/meshtastic/channels.html#qr-code"
+"/print.html#configuration-reference-1" = "https://tehachapi-hams.github.io/mesh/meshtastic/channels.html#configuration-reference"
+"/print.html#tehachapi-meshtastic-channels-strongly-suggested-to-start" = "https://tehachapi-hams.github.io/mesh/meshtastic/channels.html#tehachapi-meshtastic-channels-strongly-suggested-to-start"
+"/print.html#carried-tehachapi-meshtastic-channels-optional" = "https://tehachapi-hams.github.io/mesh/meshtastic/channels.html#carried-tehachapi-meshtastic-channels-optional"
+"/print.html#topology" = "https://tehachapi-hams.github.io/mesh/meshtastic/topology.html#topology"
+"/print.html#well-known-nodes" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#well-known-nodes"
+"/print.html#downtown-tehachapi" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#downtown-tehachapi"
+"/print.html#dt01--downtown-01" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#dt01--downtown-01"
+"/print.html#alpine-forest" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#alpine-forest"
+"/print.html#av01--alpine-village-01" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#av01--alpine-village-01"
+"/print.html#rs04--rak-solar-04" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#rs04--rak-solar-04"
+"/print.html#rs01--rak-solar-01" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#rs01--rak-solar-01"
+"/print.html#jury-ranch" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#jury-ranch"
+"/print.html#jr01--jury-ranch-01-currently-offline-replacements-ready-for-deployment" = "https://tehachapi-hams.github.io/mesh/meshtastic/well-known-nodes.html#jr01--jury-ranch-01-currently-offline-replacements-ready-for-deployment"
+"/print.html#portals" = "https://tehachapi-hams.github.io/mesh/meshtastic/portals.html#portals"
+"/print.html#mqtt-portals" = "https://tehachapi-hams.github.io/mesh/meshtastic/portals.html#mqtt-portals"
+"/print.html#downtown-01--alpine-village-01" = "https://tehachapi-hams.github.io/mesh/meshtastic/portals.html#downtown-01--alpine-village-01"
+"/print.html#run-a-node" = "https://tehachapi-hams.github.io/mesh/meshtastic/run-a-node.html#run-a-node"
+"/print.html#hardware" = "https://tehachapi-hams.github.io/mesh/meshtastic/hardware.html#hardware"
+"/print.html#location" = "https://tehachapi-hams.github.io/mesh/meshtastic/location.html#location"
+"/print.html#choosing-a-location" = "https://tehachapi-hams.github.io/mesh/meshtastic/location.html#choosing-a-location"
+"/print.html#additional-notes" = "https://tehachapi-hams.github.io/mesh/meshtastic/location.html#additional-notes"
