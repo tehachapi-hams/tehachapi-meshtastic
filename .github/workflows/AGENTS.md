@@ -7,17 +7,17 @@ Put the upstream release tag or selected upstream branch in an inline YAML
 comment on the same line. Apply this rule to remote actions inside local
 composite actions.
 
+Use `dtolnay/rust-toolchain@stable` for stable Rust as the exception to this
+pinning rule.
+
 ```yaml
 - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-- uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
-  with:
-    toolchain: stable
+- uses: dtolnay/rust-toolchain@stable
 ```
 
-When updating an action, resolve the upstream tag or branch to its commit
-and update the SHA and comment together. Set the Rust toolchain with the
-`toolchain` input. Check any separate tool version pins and run `actionlint`
-on the workflows.
+When updating a pinned action, resolve the upstream tag or branch to its
+commit and update the SHA and comment together. Check any separate tool
+version pins and run `actionlint` on the workflows.
 
 ## Review lychee failures
 

@@ -25,9 +25,7 @@ jobs:
           report-type: annotations
           fail-on-error: false
       - name: Install stable Rust
-        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
-        with:
-          toolchain: stable
+        uses: dtolnay/rust-toolchain@stable
       - name: Install mdBook
         uses: ./.github/actions/setup-mdbook
       - name: Test book
