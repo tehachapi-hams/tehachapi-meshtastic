@@ -20,7 +20,7 @@ GitHub repository for this book: [https://github.com/tehachapi-hams/tehachapi-me
 or submit corrections via the [GitHub Issues](https://github.com/tehachapi-hams/tehachapi-meshtastic/issues)
 for this project.
 
-Alternative to [Meshtastic](https://meshtastic.org), is 
+Alternative to [Meshtastic](https://meshtastic.org), is
 [MeshCom](https://icssw.org/en/meshcom/), but I think it's "too hammy" for
 folks seeking to operate with the more conservative regulation in an
 unlicensed mode. I'm not opposed to using something like MeshCom for a

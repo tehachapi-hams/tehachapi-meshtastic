@@ -11,5 +11,5 @@ Nodes in the network, MUST operate in these general settings.
 - Region: `US`
 - Modem Preset: `LONG_FAST`
 
-**NOTE:** The Modem Preset is up for debate, we need experience to drive a change in the setting,
-or confirm it.
+**NOTE:** The Modem Preset is up for debate, we need experience to drive a
+change in the setting, or confirm it.

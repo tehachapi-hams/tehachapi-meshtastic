@@ -1,10 +1,12 @@
 # Channels
 
-The current channel layout, for the Tehachapi Meshtastic network, is laid out like so.
+The current channel layout, for the Tehachapi Meshtastic network, is laid out
+like so.
 
 ## QR Code
 
-A shortcut, to getting everything dialed in, is available by using the Meshtastic App with this QR Code.
+A shortcut, to getting everything dialed in, is available by using the
+Meshtastic App with this QR Code.
 
 ![Map, as of May 2nd, 2024](./images/tehachapi-meshtastic-qrcode-20240821.png)
 
@@ -14,7 +16,8 @@ A shortcut, to getting everything dialed in, is available by using the Meshtasti
 
 ## Tehachapi Meshtastic Channels (Strongly Suggested To Start)
 
-Nodes in the network, with the exception of Default Role, SHOULD operate with these general settings:
+Nodes in the network, with the exception of Default Role, SHOULD operate with
+these general settings:
 
 | Index | Channel | Default Role  |  Name        | Purpose                                    | Encryption Setting        | Last Change |
 | :---: | :-----: | :-----------: | :----------: | :----------------------------------------: | :-----------------------: | :---------: |
@@ -30,10 +33,12 @@ Nodes in the network, with the exception of Default Role, SHOULD operate with th
 Variances:
 
 - You are not required to use these same settings, especially for a PRIMARY channel.
-  - It is recommended to try them like this to start, with low accuracy on your postion.
-  - You can privately share your position, and change your PRIMARY channel (see [details here](https://meshtastic.org/docs/configuration/tips/#not-sharing-your-location)).
-- If you remain in `LONG_FAST`, your messages in general will still be routed by the network,
-  regardless of if you share the same tooling or not. 
+  - It is recommended to try them like this to start, with low accuracy on
+    your postion.
+  - You can privately share your position, and change your PRIMARY channel
+    (see [details here][location-sharing]).
+- If you remain in `LONG_FAST`, your messages in general will still be
+  routed by the network, regardless of if you share the same tooling or not.
 
 General things to know:
 
@@ -62,3 +67,6 @@ more powerful Ham Operator nodes.
 
 | Index | Channel | Default Role  |  Name        | Purpose                                    | Encryption Setting  | Last Change |
 | :---: | :-----: | :-----------: | :----------: | :----------------------------------------: | :-----------------: | :---------: |
+
+[location-sharing]:
+  https://meshtastic.org/docs/configuration/tips/#not-sharing-your-location

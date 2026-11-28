@@ -12,4 +12,4 @@ accessability is limited in the winter. I personally have been aiming for
 "many cheap nodes" that can be deployed at peoples homes or offices. It's
 more stuff to break, but less stuff to break all at once.
 
-## Additional notes...
+## Additional notes

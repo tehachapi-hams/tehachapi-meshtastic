@@ -1,6 +1,7 @@
 # Summary
 
 - [Introduction](./intro.md)
+
 - [Configuration](./chapter_1.md)
   - [LoRa Mode](./chapter_1_mode.md)
   - [Channels](./chapter_1_channels.md)
