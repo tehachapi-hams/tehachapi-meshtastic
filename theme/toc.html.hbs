@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tehachapi Mesh table of contents</title>
+  <link rel="canonical" href="https://tehachapi-hams.github.io/mesh/toc.html">
+  <meta http-equiv="refresh" content="0; url=https://tehachapi-hams.github.io/mesh/toc.html">
+</head>
+<body>
+  <p><a href="https://tehachapi-hams.github.io/mesh/toc.html">Open the new table of contents</a>.</p>
+  <script>
+    const source = window.location;
+    if (source.search || source.hash) {
+      const destination = new URL(document.querySelector('link[rel="canonical"]').href);
+      destination.search = source.search;
+      destination.hash = source.hash;
+      source.replace(destination.href);
+    }
+  </script>
+</body>
+</html>
